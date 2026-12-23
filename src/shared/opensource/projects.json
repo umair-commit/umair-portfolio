@@ -1,11 +1,11 @@
 {
   "data": [
     {
-      "id": "R_kgDOJWL0-g",
-      "name": "mdp-diffusion",
-      "createdAt": "2023-04-13T04:18:19Z",
-      "url": "https://github.com/ashutosh1919/mdp-diffusion",
-      "description": "Text-guided image editing by manipulating diffusion path without any training.",
+      "id": "rag-ai-assistant",
+      "name": "RAG AI Assistant – Document Intelligence Platform",
+      "createdAt": "2025-11-15T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Production RAG platform for context-aware Q&A over uploaded PDFs using hybrid semantic vector search (pgvector), BM25 keyword search, Reciprocal Rank Fusion, FastAPI SSE streaming, and Next.js with page-level citations.",
       "isFork": false,
       "languages": [
         {
@@ -13,101 +13,107 @@
           "iconifyClass": "logos-python"
         },
         {
-          "name": "Shell",
-          "iconifyClass": "simple-icons:shell"
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
         },
         {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
         }
       ]
     },
     {
-      "id": "R_kgDOG_vYHA",
-      "name": "explainable-cnn",
-      "createdAt": "2022-03-13T20:41:33Z",
-      "url": "https://github.com/ashutosh1919/explainable-cnn",
-      "description": "📦 PyTorch based visualization package for generating layer-wise explanations for CNNs.",
+      "id": "ai-saas-crm",
+      "name": "AI SaaS CRM & Lead Intelligence Platform",
+      "createdAt": "2026-08-10T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Multi-tenant AI-powered CRM SaaS with automated lead scoring, email/ticket summarization, pipeline analytics, RBAC, and webhook integrations built on Next.js, NestJS, PostgreSQL, and Redis.",
       "isFork": false,
       "languages": [
         {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        }
-      ]
-    },
-    {
-      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
-      "name": "masterPortfolio",
-      "createdAt": "2020-03-06T16:26:54Z",
-      "url": "https://github.com/ashutosh1919/masterPortfolio",
-      "description": "🔥 The Complete Customizable Software Developer Portfolio Template which lets you showcase your work and provides each and every detail about you as Software Developer.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
         },
         {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "NestJS",
+          "iconifyClass": "simple-icons:nestjs"
         },
         {
-          "name": "Dockerfile",
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        },
+        {
+          "name": "Docker",
           "iconifyClass": "simple-icons:docker"
         }
       ]
     },
     {
-      "id": "R_kgDOG0_8uQ",
-      "name": "react-awesome-shapes",
-      "createdAt": "2022-02-11T14:50:20Z",
-      "url": "https://github.com/ashutosh1919/react-awesome-shapes",
-      "description": "🌀 Insert Awesome Shapes into Your React Site with Ease.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
-        },
-        {
-          "name": "Shell",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
-        }
-      ]
-    },
-    {
-      "id": "R_kgDOGcPKSQ",
-      "name": "neuro-symbolic-sudoku-solver",
-      "createdAt": "2021-11-26T17:56:07Z",
-      "url": "https://github.com/ashutosh1919/neuro-symbolic-sudoku-solver",
-      "description": "⚙️ Solving sudoku using Deep Reinforcement learning in combination with powerful symbolic representations.",
+      "id": "agentic-workflow-engine",
+      "name": "Agentic Workflow & Support Automation Engine",
+      "createdAt": "2026-10-05T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Production tool-calling agentic backend in Python and FastAPI for multi-step customer support triage, structured data extraction, and human-in-the-loop approvals with AWS S3 artifact storage.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
           "iconifyClass": "logos-python"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
         }
       ]
     },
     {
-      "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
-      "name": "react-liquidswipe",
-      "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "id": "multi-tenant-ecommerce",
+      "name": "Multi-Tenant E-Commerce Platform",
+      "createdAt": "2025-09-01T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Modular-monolith multi-tenant e-commerce architecture built with NestJS, Next.js, Prisma ORM, and PostgreSQL, featuring JWT auth, RBAC, audit logging, Redis caching, and AWS infrastructure.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
+        },
+        {
+          "name": "NestJS",
+          "iconifyClass": "simple-icons:nestjs"
+        },
+        {
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        }
+      ]
+    },
+    {
+      "id": "bless-night-ecommerce",
+      "name": "Bless Night – Bilingual Furniture E-Commerce",
+      "createdAt": "2025-06-10T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Bilingual (Arabic/English) e-commerce platform shipped for a live client with Next.js, MongoDB, Urway payment gateway, Flow courier logistics, custom admin CMS, and Cloudflare optimization.",
       "isFork": false,
       "languages": [
         {
@@ -115,8 +121,130 @@
           "iconifyClass": "logos-javascript"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        }
+      ]
+    },
+    {
+      "id": "ai-pr-reviewer",
+      "name": "AI Code Review & PR Summarizer",
+      "createdAt": "2026-06-18T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Automated GitHub pull request reviewer that analyzes diffs, flags security/performance issues, and posts structured summaries using TypeScript, Next.js, and GitHub Actions.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
+        },
+        {
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
+        },
+        {
+          "name": "GitHub Actions",
+          "iconifyClass": "simple-icons:githubactions"
+        }
+      ]
+    },
+    {
+      "id": "collaborative-knowledge-base",
+      "name": "Team Knowledge Base & Semantic Search",
+      "createdAt": "2026-04-22T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Internal wiki and documentation hub with role-based workspaces, markdown editing, and pgvector-powered semantic search built with Next.js, NestJS, PostgreSQL, and Docker.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
+        },
+        {
+          "name": "NestJS",
+          "iconifyClass": "simple-icons:nestjs"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        }
+      ]
+    },
+    {
+      "id": "voice-intake-saas",
+      "name": "Voice-to-Structured-Data Intake SaaS",
+      "createdAt": "2026-02-14T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Audio transcription and structured JSON extraction pipeline for client intake forms, storing recordings in AWS S3 and serving a React/FastAPI dashboard.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        }
+      ]
+    },
+    {
+      "id": "invoice-ocr-pipeline",
+      "name": "Automated Invoice & Document OCR Pipeline",
+      "createdAt": "2025-12-03T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "End-to-end document processing service that ingests PDFs from AWS S3, extracts line items with validation rules, and exports clean accounting records via REST APIs.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        }
+      ]
+    },
+    {
+      "id": "saas-billing-portal",
+      "name": "SaaS Subscription & Usage Billing Portal",
+      "createdAt": "2025-04-19T00:00:00Z",
+      "url": "https://github.com/umair-commit",
+      "description": "Multi-plan SaaS billing and metering dashboard with webhook-driven subscription lifecycle, usage quotas, and audit logs built with Next.js, NestJS, TypeScript, and PostgreSQL.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "iconifyClass": "simple-icons:typescript"
+        },
+        {
+          "name": "Next.js",
+          "iconifyClass": "simple-icons:nextdotjs"
+        },
+        {
+          "name": "NestJS",
+          "iconifyClass": "simple-icons:nestjs"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
         }
       ]
     }
