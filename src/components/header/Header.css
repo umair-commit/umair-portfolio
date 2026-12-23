@@ -1,6 +1,8 @@
 /* header */
 
 .header {
+  position: relative;
+  z-index: 100;
   display: block;
   max-width: 90%;
   padding: 20px 10px;
