@@ -25,9 +25,8 @@ npm start
 
 Build for production:
 
-```bash
+`bash
 npm run build
-```
 
 ## Contact
 
